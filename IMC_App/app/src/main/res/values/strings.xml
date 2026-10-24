@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">IMC_App</string>
+    <string name="txt_usuario">Usuario</string>
+    <string name="txt_usuariodica">Usuario de acesso</string>
+    <string name="txt_btacessar">Acessar</string>
+    <string name="txt_androidlogo">Logo do Android</string>
+    <string name="txt_senha">Senha</string>
+    <string name="txt_btsair">Sair</string>
+    <string name="txt_btbiometria">Biometria</string>
+    <string name="txt_senhadica">Senha de acesso</string>
+    <string name="txt_usuariodicaauto">Insira o usuario de acesso</string>
+</resources>
