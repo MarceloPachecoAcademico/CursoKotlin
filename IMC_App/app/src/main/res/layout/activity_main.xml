@@ -90,7 +90,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/btCalcular" />
+        app:layout_constraintTop_toBottomOf="@+id/btEnviarEmail" />
 
     <TextView
         android:id="@+id/textView7"
@@ -130,4 +130,23 @@
         android:text="Name"
         app:layout_constraintStart_toStartOf="@+id/textView8"
         app:layout_constraintTop_toTopOf="@+id/etPeso" />
+
+    <Button
+        android:id="@+id/btEnviarEmail"
+        android:layout_width="130dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="E-mail"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/btCalcular"
+        app:layout_constraintTop_toBottomOf="@+id/btCalcular" />
+
+    <Button
+        android:id="@+id/btEnviarSMS"
+        android:layout_width="130dp"
+        android:layout_height="wrap_content"
+        android:text="SMS"
+        app:layout_constraintStart_toStartOf="@+id/btLimpar"
+        app:layout_constraintTop_toTopOf="@+id/btEnviarEmail" />
 </androidx.constraintlayout.widget.ConstraintLayout>

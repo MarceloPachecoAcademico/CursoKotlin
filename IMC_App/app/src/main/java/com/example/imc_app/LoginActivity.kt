@@ -17,19 +17,19 @@ class LoginActivity : AppCompatActivity() {
         binding = ActivityLoginBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        val telaMain = Intent(this, MainActivity::class.java)
-        var usuario : String
-        usuario = binding.etUsuario.text.toString().trim()
-        telaMain.putExtra("teste", usuario)
 
         binding.btAcessar.setOnClickListener {
-            if (binding.etUsuario.text.toString().trim() == "Marcelo" && binding.etSenha.text.toString() == "123" ){
+            val usuario = binding.etUsuario.text.toString().trim()
+            val senha = binding.etSenha.text.toString()
+
+            if ((usuario == "Marcelo") && (senha == "123")) {
+                val telaMain = Intent(this, MainActivity::class.java).apply {
+                    putExtra("usuario", usuario)
+                }
                 startActivity(telaMain)
-            }
-            else{
+            } else {
                 Toast.makeText(this, "Usuário e/ou senha inválido(s).", Toast.LENGTH_SHORT).show()
             }
-
         }
 
         binding.btSairLogin.setOnClickListener {
